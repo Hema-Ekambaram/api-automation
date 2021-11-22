@@ -1,0 +1,7 @@
+{
+    "status": {
+        "errorCode": "30010",
+        "errorMessage": "providerNumber can not be empty or null",
+        "displayMessage": "ReqID - TrackingId11610528574485; DataService Internal Error"
+    }
+}

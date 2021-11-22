@@ -1,0 +1,52 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "70010000A21436",
+            "active": true,
+            "name": [
+                {
+                    "text": "LAURA R SHEINGOLD",
+                    "family": "SHEINGOLD",
+                    "given": [
+                        "LAURA",
+                        "R"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6177262066"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "MASS GENERAL HOSP",
+                        "55 FRUIT ST WAC 615"
+                    ],
+                    "city": "BOSTON",
+                    "state": "MA",
+                    "postalCode": "02114"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 1,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

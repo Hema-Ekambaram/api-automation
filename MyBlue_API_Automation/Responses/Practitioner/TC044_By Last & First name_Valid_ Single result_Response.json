@@ -1,0 +1,51 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "70010000Z41153",
+            "active": true,
+            "name": [
+                {
+                    "text": "PATRICK A KRZYZEWSKI",
+                    "family": "KRZYZEWSKI",
+                    "given": [
+                        "PATRICK",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DPM"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "7635 W OKLAHOMA AVE"
+                    ],
+                    "city": "MILWAUKEE",
+                    "state": "WI",
+                    "postalCode": "53219"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

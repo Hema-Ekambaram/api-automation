@@ -1,0 +1,334 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135362393"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "HOLYOKE PEDIATRIC ASSOC",
+                        "150 LOWER WESTFIELD RD"
+                    ],
+                    "city": "HOLYOKE",
+                    "state": "MA",
+                    "postalCode": "01040"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                },
+                {
+                    "language": "SPA"
+                }
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1588602320",
+            "providerNumber": "70010000J58936",
+            "active": true,
+            "name": [
+                {
+                    "text": "KRISTIN A LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "KRISTIN",
+                        "A"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135991201"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "GEORGE F VITEK MD AND ASS",
+                        "2207 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 8,
+        "totalElements": 8
+    }
+}

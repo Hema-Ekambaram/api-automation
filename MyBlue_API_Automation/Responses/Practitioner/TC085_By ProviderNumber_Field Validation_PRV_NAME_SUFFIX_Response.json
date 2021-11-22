@@ -1,0 +1,63 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1548314891",
+            "providerNumber": "70010000Y36648",
+            "active": true,
+            "name": [
+                {
+                    "text": "ROGER E MERCALDI III",
+                    "family": "MERCALDI III",
+                    "given": [
+                        "ROGER",
+                        "E"
+                    ],
+                    "prefix": [
+                        "DC"
+                    ],
+                    "suffix": [
+                        "III"
+                    ]
+                }
+            ],
+            "email": [
+                {
+                    "system": "email",
+                    "value": "DRROGM@CS.COM"
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9785268400"
+                }
+            ],
+            "gender": "male",
+            "address": [
+                {
+                    "line": [
+                        "SEASIDE WELLNESS AND SPA",
+                        "4B SUMMER ST"
+                    ],
+                    "city": "MANCHESTER",
+                    "state": "MA",
+                    "postalCode": "01944"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 1,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

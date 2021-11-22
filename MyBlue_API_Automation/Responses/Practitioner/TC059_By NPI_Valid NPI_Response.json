@@ -1,0 +1,160 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1871601526",
+            "providerNumber": "70010000J19325",
+            "active": true,
+            "name": [
+                {
+                    "text": "NORA M LAVER",
+                    "family": "LAVER",
+                    "given": [
+                        "NORA",
+                        "M"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6176365828"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "NEMC BOX 7105",
+                        "800 WASHINGTON ST"
+                    ],
+                    "city": "BOSTON",
+                    "state": "MA",
+                    "postalCode": "02111"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                },
+                {
+                    "language": "SPA"
+                },
+                {
+                    "language": "HIN"
+                },
+                {
+                    "language": "RUS"
+                },
+                {
+                    "language": "FAR"
+                }
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1871601526",
+            "providerNumber": "70010000J58862",
+            "active": true,
+            "name": [
+                {
+                    "text": "NORA M LAVER",
+                    "family": "LAVER",
+                    "given": [
+                        "NORA",
+                        "M"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6176365828"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "NEMC BOX 7105",
+                        "800 WASHINGTON ST"
+                    ],
+                    "city": "BOSTON",
+                    "state": "MA",
+                    "postalCode": "02111"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                },
+                {
+                    "language": "SPA"
+                },
+                {
+                    "language": "HIN"
+                },
+                {
+                    "language": "RUS"
+                },
+                {
+                    "language": "FAR"
+                }
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1871601526",
+            "providerNumber": "70010000VD538W",
+            "active": true,
+            "name": [
+                {
+                    "text": "NORA M LAVER",
+                    "family": "LAVER",
+                    "given": [
+                        "NORA",
+                        "M"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5085834500"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "VA MEDICAL CENTER",
+                        "150 SO HUNTINGTON AVE"
+                    ],
+                    "city": "BOSTON",
+                    "state": "MA",
+                    "postalCode": "02130"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 3,
+        "totalElements": 3
+    }
+}

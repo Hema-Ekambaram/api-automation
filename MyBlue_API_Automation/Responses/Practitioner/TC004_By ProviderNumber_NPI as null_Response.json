@@ -1,0 +1,47 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "70010000000A23",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5086860090"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "HEALTH CENTER",
+                        "34 HAVERHILL STREET"
+                    ],
+                    "city": "LAWRENCE",
+                    "state": "MA",
+                    "postalCode": "01841"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

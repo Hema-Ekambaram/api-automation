@@ -1,0 +1,32 @@
+package com.bcbsma.Utilities;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Properties;
+
+public class ReadQuery {
+	
+	static Properties pro;
+	public static FileInputStream fis;
+	
+	public static String readParamValue(String key) throws IOException
+	{
+		
+		String value = null;
+		try
+		{
+			fis = new FileInputStream(new File("Configuration/Query.properties"));
+			pro = new Properties();
+			pro.load(fis);
+			value = pro.getProperty(key);
+		}
+		catch (Exception e)
+		{
+			System.out.println(e.getMessage());
+		}
+		
+		return value;
+	}
+
+}

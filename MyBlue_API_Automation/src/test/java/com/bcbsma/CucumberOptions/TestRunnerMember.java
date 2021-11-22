@@ -1,0 +1,16 @@
+package com.bcbsma.CucumberOptions;
+
+import org.junit.runner.RunWith;
+import cucumber.api.junit.Cucumber;
+import cucumber.api.CucumberOptions;
+
+@RunWith(Cucumber.class)
+@CucumberOptions(features="src/test/java/features/MemberInformationalAPI.feature",
+					format={"json:target/cucumber.json"},
+					tags={"@Regression"},
+					glue={"helpers","stepDefinitions"}
+)
+
+public class TestRunnerMember {
+
+}

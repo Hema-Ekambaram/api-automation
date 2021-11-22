@@ -1,0 +1,47 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "700100001B084Y",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "8187900581"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "STE 340",
+                        "1809 VERDUGO BLVD"
+                    ],
+                    "city": "GLENDALE",
+                    "state": "CA",
+                    "postalCode": "91208"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

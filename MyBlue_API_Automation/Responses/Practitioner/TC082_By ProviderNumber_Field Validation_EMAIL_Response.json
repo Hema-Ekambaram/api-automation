@@ -1,0 +1,62 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1144262445",
+            "providerNumber": "70010000W01950",
+            "active": true,
+            "name": [
+                {
+                    "text": "HARRY E KLEBANOFF",
+                    "family": "KLEBANOFF",
+                    "given": [
+                        "HARRY",
+                        "E"
+                    ],
+                    "prefix": [
+                        "PHD"
+                    ]
+                }
+            ],
+            "email": [
+                {
+                    "system": "email",
+                    "value": "MAGRANT64@VERIZON.NET"
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5082387766"
+                }
+            ],
+            "gender": "male",
+            "address": [
+                {
+                    "line": [
+                        "CHILD AND FAMILY PSCYHOLO",
+                        "115 MAIN ST STE 2D"
+                    ],
+                    "city": "NORTH EASTON",
+                    "state": "MA",
+                    "postalCode": "02356"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 1,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

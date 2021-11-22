@@ -1,0 +1,276 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "700100000004DC",
+            "active": true,
+            "name": [
+                {
+                    "text": "PETER E MASZTAL",
+                    "family": "MASZTAL",
+                    "given": [
+                        "PETER",
+                        "E"
+                    ],
+                    "prefix": [
+                        "DC"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135431962"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "TRI TOWN OFF CTR",
+                        "6 STONY HILL ROAD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000856",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9999999999"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "POST OFFICE BOX 429"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000N76",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135962411"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "9 MAPLE ST"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        },
+        {
+            "providerNumber": "70010000007154",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "1997 BOSTON ROAD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1194724435",
+            "providerNumber": "70010000012459",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135963122"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "EMERGENCY AMBULANCE",
+                        "2770 BOSTON RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        },
+        {
+            "providerNumber": "70010000057487",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4137327312"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "667 TINKHAM RD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000083087",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4135964832"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "2785 BOSTON ROAD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1932165149",
+            "providerNumber": "70010000120554",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4137851683"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "2689 BOSTON ROAD"
+                    ],
+                    "city": "WILBRAHAM",
+                    "state": "MA",
+                    "postalCode": "01095"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 8,
+        "totalElements": 370
+    }
+}

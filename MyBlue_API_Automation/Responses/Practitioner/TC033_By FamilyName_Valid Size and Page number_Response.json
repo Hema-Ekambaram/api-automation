@@ -1,0 +1,307 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "700100001A1HEH",
+            "active": true,
+            "name": [
+                {
+                    "text": "BEENA G JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "BEENA",
+                        "G"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9792973882"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "STE 8A",
+                        "145 OYSTER CREEK DR"
+                    ],
+                    "city": "LAKE JACKSON",
+                    "state": "TX",
+                    "postalCode": "77566"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A1PCY",
+            "active": true,
+            "name": [
+                {
+                    "text": "BEENA G JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "BEENA",
+                        "G"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9792973882"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "STE 8A",
+                        "145 OYSTER CREEK DR"
+                    ],
+                    "city": "LAKE JACKSON",
+                    "state": "TX",
+                    "postalCode": "77566"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A298K",
+            "active": true,
+            "name": [
+                {
+                    "text": "ELIANE A JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "ELIANE",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5865669916"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "LAKESIDE MALL",
+                        "14100 LAKESIDE CIRCLE"
+                    ],
+                    "city": "STERLING HEIGHTS",
+                    "state": "MI",
+                    "postalCode": "48313"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A2BEY",
+            "active": true,
+            "name": [
+                {
+                    "text": "ELIANE A JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "ELIANE",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "2488792300"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "111 EAST LONG LAKE RD"
+                    ],
+                    "city": "TROY",
+                    "state": "MI",
+                    "postalCode": "48085"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A2BF0",
+            "active": true,
+            "name": [
+                {
+                    "text": "ELIANE A JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "ELIANE",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5869792800"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "13403 13 MILE RD"
+                    ],
+                    "city": "WARREN",
+                    "state": "MI",
+                    "postalCode": "48088"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A2BF1",
+            "active": true,
+            "name": [
+                {
+                    "text": "ELIANE A JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "ELIANE",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5867784151"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "22646 NINE MILE RD"
+                    ],
+                    "city": "SAINT CLAIR SHORES",
+                    "state": "MI",
+                    "postalCode": "48080"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A2BF4",
+            "active": true,
+            "name": [
+                {
+                    "text": "ELIANE A JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "ELIANE",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "2485839888"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "STE 100",
+                        "255 WEST 13 MILE RD"
+                    ],
+                    "city": "MADISON HEIGHTS",
+                    "state": "MI",
+                    "postalCode": "48071"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A2BF5",
+            "active": true,
+            "name": [
+                {
+                    "text": "ELIANE A JOHN",
+                    "family": "JOHN",
+                    "given": [
+                        "ELIANE",
+                        "A"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7347225130"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "37380 GLENWOOD RD"
+                    ],
+                    "city": "WESTLAND",
+                    "state": "MI",
+                    "postalCode": "48186"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 2,
+        "size": 8,
+        "currentElements": 16,
+        "totalElements": 72
+    }
+}

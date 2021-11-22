@@ -1,0 +1,303 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "700100001A04PP",
+            "active": true,
+            "name": [
+                {
+                    "text": "PARKER M JARVIS",
+                    "family": "JARVIS",
+                    "given": [
+                        "PARKER",
+                        "M"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148825208"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "STE 120",
+                        "555 WEST SCHROCK RD"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A0BZS",
+            "active": true,
+            "name": [
+                {
+                    "text": "ROGER E RETHERFORD",
+                    "family": "RETHERFORD",
+                    "given": [
+                        "ROGER",
+                        "E"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148398000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "STE 104",
+                        "279 NORTH STATE RD"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A0C90",
+            "active": true,
+            "name": [
+                {
+                    "text": "JEFFREY W KRAUSE",
+                    "family": "KRAUSE",
+                    "given": [
+                        "JEFFREY",
+                        "W"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148957429"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "190 SOUTH STATE ST"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A0DMN",
+            "active": true,
+            "name": [
+                {
+                    "text": "VICKI M HOUCK",
+                    "family": "HOUCK",
+                    "given": [
+                        "VICKI",
+                        "M"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148828000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "300 SOUTH STATE ST"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A0DMO",
+            "active": true,
+            "name": [
+                {
+                    "text": "SAADIA BUKHARI",
+                    "family": "BUKHARI",
+                    "given": [
+                        "SAADIA"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148828000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "300 SOUTH STATE ST"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A1UXP",
+            "active": true,
+            "name": [
+                {
+                    "text": "ROGER E RETHERFORD",
+                    "family": "RETHERFORD",
+                    "given": [
+                        "ROGER",
+                        "E"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148398000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "1219 A COUNTY LINE RD"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A1Y1F",
+            "active": true,
+            "name": [
+                {
+                    "text": "SAADIA BUKHARI",
+                    "family": "BUKHARI",
+                    "given": [
+                        "SAADIA"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148828000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "45 HUBER VILLAGE BLVD"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A1Y1G",
+            "active": true,
+            "name": [
+                {
+                    "text": "VICKI M HOUCK",
+                    "family": "HOUCK",
+                    "given": [
+                        "VICKI",
+                        "M"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6148828000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "45 HUBER VILLAGE BLVD"
+                    ],
+                    "city": "WESTERVILLE",
+                    "state": "OH",
+                    "postalCode": "43081"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 8,
+        "totalElements": 211
+    }
+}

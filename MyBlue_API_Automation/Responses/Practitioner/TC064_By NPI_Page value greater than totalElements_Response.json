@@ -1,0 +1,16 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        
+    ],
+    "pagination": {
+        "page": 2,
+        "size": 8,
+        "currentElements": 0,
+        "totalElements": 3
+    }
+}

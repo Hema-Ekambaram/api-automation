@@ -1,0 +1,307 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "70010000083402",
+            "active": true,
+            "name": [
+                {
+                    "text": "JOHN F LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "JOHN",
+                        "F"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "2077741816"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "12 REVERE ST"
+                    ],
+                    "city": "PORTLAND",
+                    "state": "ME",
+                    "postalCode": "04103"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000083453",
+            "active": true,
+            "name": [
+                {
+                    "text": "ROBERT P LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "ROBERT",
+                        "P"
+                    ],
+                    "prefix": [
+                        "DC"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "1200 BROADWAY"
+                    ],
+                    "city": "SO PORTLAND",
+                    "state": "ME",
+                    "postalCode": "04106"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1730548595",
+            "providerNumber": "700100000AP756",
+            "active": true,
+            "name": [
+                {
+                    "text": "ALEXANDRA E LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "ALEXANDRA",
+                        "E"
+                    ],
+                    "prefix": [
+                        "PA"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5083831000"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "METROWEST EMERGENCY",
+                        "115 LINCOLN ST"
+                    ],
+                    "city": "FRAMINGHAM",
+                    "state": "MA",
+                    "postalCode": "01702"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        },
+        {
+            "providerNumber": "700100001A01QJ",
+            "active": true,
+            "name": [
+                {
+                    "text": "MARIA G LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "MARIA",
+                        "G"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7736224662"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "5826 WEST FULLERTON AVE"
+                    ],
+                    "city": "CHICAGO",
+                    "state": "IL",
+                    "postalCode": "60639"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A04S3",
+            "active": true,
+            "name": [
+                {
+                    "text": "PATRICK W LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "PATRICK",
+                        "W"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "3135843210"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "7247 SCHAEFER RD"
+                    ],
+                    "city": "DEARBORN",
+                    "state": "MI",
+                    "postalCode": "48126"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A04SI",
+            "active": true,
+            "name": [
+                {
+                    "text": "ROBERT T LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "ROBERT",
+                        "T"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "4146912630"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "234 OAKTON AVE"
+                    ],
+                    "city": "PEWAUKEE",
+                    "state": "WI",
+                    "postalCode": "53072"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A0F1L",
+            "active": true,
+            "name": [
+                {
+                    "text": "CHRISTOPHER L LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "CHRISTOPHER",
+                        "L"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "3046977381"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "2790 SALTWELL RD"
+                    ],
+                    "city": "HUNTINGTON",
+                    "state": "WV",
+                    "postalCode": "25705"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "700100001A0G1L",
+            "active": true,
+            "name": [
+                {
+                    "text": "JOSEPH LYNCH",
+                    "family": "LYNCH",
+                    "given": [
+                        "JOSEPH"
+                    ],
+                    "prefix": [
+                        "DDS"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9084549800"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "320 SOUTH MAIN ST"
+                    ],
+                    "city": "PHILLIPSBURG",
+                    "state": "NJ",
+                    "postalCode": "08865"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 8,
+        "currentElements": 8,
+        "totalElements": 269
+    }
+}

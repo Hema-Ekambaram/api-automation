@@ -1,0 +1,46 @@
+pipeline{
+
+    agent any
+
+        tools{
+            jdk "java8"
+            maven "Maven_3_6_3"
+        }
+     
+        triggers { 
+        
+        gitlab(triggerOnPush: true, triggerOnMergeRequest: true, branchFilterType: 'All')
+    }
+     
+	stages {
+         
+       stage('Clone')
+       {
+           steps{
+               git credentialsId: 'ngadar01', url: 'https://gitlab.bcbsma.com/ngadar01/sd_pcf.git'
+           }
+          
+       }
+     stage ('Exec Maven') {
+            steps {
+                rtMavenRun (
+                    pom: 'pom.xml',
+                    goals: 'clean install'
+                )
+            }
+        }
+
+
+        stage ('Cucumber Reports') {
+
+            steps {
+                    cucumber failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', jsonReportDirectory: 'target', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
+
+            }
+
+        }
+
+    }
+    
+
+}

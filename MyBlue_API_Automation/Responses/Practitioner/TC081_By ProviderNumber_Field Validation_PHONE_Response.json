@@ -1,0 +1,68 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1871601526",
+            "providerNumber": "70010000J58862",
+            "active": true,
+            "name": [
+                {
+                    "text": "NORA M LAVER",
+                    "family": "LAVER",
+                    "given": [
+                        "NORA",
+                        "M"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6176365828"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "NEMC BOX 7105",
+                        "800 WASHINGTON ST"
+                    ],
+                    "city": "BOSTON",
+                    "state": "MA",
+                    "postalCode": "02111"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                },
+                {
+                    "language": "SPA"
+                },
+                {
+                    "language": "HIN"
+                },
+                {
+                    "language": "RUS"
+                },
+                {
+                    "language": "FAR"
+                }
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 1,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

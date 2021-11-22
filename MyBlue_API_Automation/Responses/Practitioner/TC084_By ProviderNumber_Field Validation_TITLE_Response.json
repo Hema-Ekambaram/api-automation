@@ -1,0 +1,56 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1205324746",
+            "providerNumber": "70010000AP7321",
+            "active": true,
+            "name": [
+                {
+                    "text": "JOSEPH W KAHORO",
+                    "family": "KAHORO",
+                    "given": [
+                        "JOSEPH",
+                        "W"
+                    ],
+                    "prefix": [
+                        "PA"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "5087657899"
+                }
+            ],
+            "gender": "male",
+            "address": [
+                {
+                    "line": [
+                        "HARRINGTON PHYSICIAN",
+                        "100 SOUTH ST  STE 208"
+                    ],
+                    "city": "SOUTHBRIDGE",
+                    "state": "MA",
+                    "postalCode": "01550"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 1,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

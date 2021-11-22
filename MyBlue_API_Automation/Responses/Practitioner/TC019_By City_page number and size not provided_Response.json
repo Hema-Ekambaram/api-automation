@@ -1,0 +1,817 @@
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "providerNumber": "70010000000022",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9999999999"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "MEMORIAL HOSPITAL",
+                        "POST OFFICE BOX 271"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000127",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9999999999"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "POST OFFICE BOX 271"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000413",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "163 HILLSIDE AVENUE"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000659",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816480909"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "87 MYSTIC STREET"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000757",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9999999999"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "SURGICAL DAY CARE CT",
+                        "POST OFFICE BOX 271"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000C22",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "12 PRESCOTT STREET"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02703"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000D11",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "22 MILL ST STE 106"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000H28",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "SURGICAL DAY CARE",
+                        "HOSPITAL ROAD"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02174"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000H40",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "HOSPITAL ROAD"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02174"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000L17",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816436090"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "HEALTH INC",
+                        "37 BROADWAY"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ITA"
+                },
+                {
+                    "language": "SPA"
+                },
+                {
+                    "language": "RUS"
+                },
+                {
+                    "language": "ENG"
+                }
+            ]
+        },
+        {
+            "providerNumber": "70010000000R26",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816461500"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "HOSPITAL ROAD"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02174"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000R62",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9999999999"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "108 PLEASANT ST"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000W34",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816412800"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "FORCE HOME HLTH SERVICES",
+                        "60 LOWELL STREET"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000W64",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816489530"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "PARK AVE NRSG AND REHAB",
+                        "146 PARK AVE"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                }
+            ]
+        },
+        {
+            "providerNumber": "70010000000W79",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7814475541"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "8 OLD MYSTIC ST"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000X29",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816461500"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "HOSPITAL ROAD"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02174"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000000X60",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816461500"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "THE TCU AT SYMMES",
+                        "HOSPITAL ROAD"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02174"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000008758",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "0000000000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "11 MEDFORD ST"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000009164",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816465429"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "37 FOUNTAIN ROAD"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000015058",
+            "active": true,
+            "name": [
+                {
+                    "text": "RICHARD W BAKER",
+                    "family": "BAKER",
+                    "given": [
+                        "RICHARD",
+                        "W"
+                    ],
+                    "prefix": [
+                        "OD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816483420"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "11 JASON STREET"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000021787",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816486767"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "369 MASS AVE"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000026869",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816410100"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "792 MASS AVE"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000027787",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816433267"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "1043 MASS AVE"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02476"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "nationalProviderIdentifier": "1518969534",
+            "providerNumber": "70010000035959",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "7816461000"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "RESCUE SERVICES",
+                        "112 MYSTIC STREET"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                
+            ]
+        },
+        {
+            "providerNumber": "70010000037087",
+            "active": true,
+            "name": [
+                {
+                    "text": "",
+                    "given": [
+                        
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "9999999999"
+                }
+            ],
+            "address": [
+                {
+                    "line": [
+                        "201 MASS AVE"
+                    ],
+                    "city": "ARLINGTON",
+                    "state": "MA",
+                    "postalCode": "02474"
+                }
+            ],
+            "communication": [
+                
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 25,
+        "currentElements": 25,
+        "totalElements": 3239
+    }
+}

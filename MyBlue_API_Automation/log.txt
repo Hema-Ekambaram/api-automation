@@ -1,0 +1,101 @@
+Request method:	GET
+Request URI:	http://biibt01vr:7902/practitioners/1.0/findByProviderNumber?providerNumber=70010000J58862&page=1&size=1
+Proxy:			<none>
+Request params:	providerNumber=70010000J58862
+				page=1
+				size=1
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		X-SubmitDateTime=SubmitDateTime11610528659349
+				X-Mgwapp-Id=Mgwapp-Id11610528659349
+				X-ClientName=ClientName11610528659349
+				X-ClientSessionId=ClientSessionId11610528659349
+				X-UserId=UserId11610528659349
+				X-TrackingId=TrackingId11610528659349
+				X-UserRole=UserRole11610528659349
+				Accept=*/*
+				Content-Type=application/json; charset=UTF-8
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Content-Length: 624
+X-TrackingId: TrackingId11610528659349
+X-ClientSessionId: ClientSessionId11610528659349
+X-ClientName: ClientName11610528659349
+X-UserId: UserId11610528659349
+X-UserRole: UserRole11610528659349
+X-SubmitDateTime: SubmitDateTime11610528659349
+Content-Type: application/json; charset=utf-8
+Date: Wed, 13 Jan 2021 09:04:19 GMT
+
+{
+    "status": {
+        "errorCode": "0",
+        "errorMessage": "",
+        "displayMessage": ""
+    },
+    "practitioners": [
+        {
+            "nationalProviderIdentifier": "1871601526",
+            "providerNumber": "70010000J58862",
+            "active": true,
+            "name": [
+                {
+                    "text": "NORA M LAVER",
+                    "family": "LAVER",
+                    "given": [
+                        "NORA",
+                        "M"
+                    ],
+                    "prefix": [
+                        "MD"
+                    ]
+                }
+            ],
+            "phone": [
+                {
+                    "system": "phone",
+                    "value": "6176365828"
+                }
+            ],
+            "gender": "female",
+            "address": [
+                {
+                    "line": [
+                        "NEMC BOX 7105",
+                        "800 WASHINGTON ST"
+                    ],
+                    "city": "BOSTON",
+                    "state": "MA",
+                    "postalCode": "02111"
+                }
+            ],
+            "communication": [
+                {
+                    "language": "ENG"
+                },
+                {
+                    "language": "SPA"
+                },
+                {
+                    "language": "HIN"
+                },
+                {
+                    "language": "RUS"
+                },
+                {
+                    "language": "FAR"
+                }
+            ]
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "size": 1,
+        "currentElements": 1,
+        "totalElements": 1
+    }
+}

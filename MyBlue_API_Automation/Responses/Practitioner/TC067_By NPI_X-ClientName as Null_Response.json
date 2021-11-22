@@ -1,0 +1,7 @@
+{
+    "status": {
+        "errorCode": "10020",
+        "errorMessage": "X-Clientname is not available in Header",
+        "displayMessage": "ReqID - TrackingId11610528638626; Data Validation Error"
+    }
+}
