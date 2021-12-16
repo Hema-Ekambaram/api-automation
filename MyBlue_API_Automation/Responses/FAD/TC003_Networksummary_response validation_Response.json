@@ -1,0 +1,161 @@
+{
+    "members": [
+        {
+            "firstName": "Victor",
+            "middleName": null,
+            "lastName": "Macdon",
+            "fadVendorMemberNumber": "04e15cd62e850f27db7a639f6fb1f73e09b25794",
+            "relationship": "SELF"
+        }
+    ],
+    "hccsFlag": false,
+    "networks": [
+        {
+            "id": "311005011",
+            "name": "HMO BLUE",
+            "planIndicator": true
+        },
+        {
+            "id": "311005002",
+            "name": "ADVANTAGE BLUE (EPO)",
+            "planIndicator": false
+        },
+        {
+            "id": "311005003",
+            "name": "ADVANTAGE BLUE (EPO) WITH HOSPITAL CHOICE COST SHARE FEATURE",
+            "planIndicator": false
+        },
+        {
+            "id": "311006115",
+            "name": "BLUE HIGH PERFORMANCE",
+            "planIndicator": false
+        },
+        {
+            "id": "311006116",
+            "name": "BLUE HIGH PERFORMANCE TIERED",
+            "planIndicator": false
+        },
+        {
+            "id": "311005006",
+            "name": "DENTAL BLUE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005007",
+            "name": "DENTAL BLUE PPO",
+            "planIndicator": false
+        },
+        {
+            "id": "311005014",
+            "name": "HMO BLUE NEW ENGLAND",
+            "planIndicator": false
+        },
+        {
+            "id": "311005032",
+            "name": "HMO BLUE NEW ENGLAND OPTIONS V.5",
+            "planIndicator": false
+        },
+        {
+            "id": "311005016",
+            "name": "HMO BLUE NEW ENGLAND WITH HOSPITAL CHOICE COST SHARE FEATURE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005031",
+            "name": "HMO BLUE OPTIONS V.5",
+            "planIndicator": false
+        },
+        {
+            "id": "311005034",
+            "name": "HMO BLUE SELECT",
+            "planIndicator": false
+        },
+        {
+            "id": "311005012",
+            "name": "HMO BLUE WITH HOSPITAL CHOICE COST SHARE FEATURE",
+            "planIndicator": false
+        },
+        {
+            "id": "1000013",
+            "name": "INDEMNITY",
+            "planIndicator": false
+        },
+        {
+            "id": "311005011",
+            "name": "MANAGED BLUE FOR SENIORS",
+            "planIndicator": false
+        },
+        {
+            "id": "311005021",
+            "name": "MEDEX CHOICE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005022",
+            "name": "MEDICARE HMO BLUE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005023",
+            "name": "MEDICARE PPO BLUE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005011",
+            "name": "NETWORK BLUE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005014",
+            "name": "NETWORK BLUE NEW ENGLAND",
+            "planIndicator": false
+        },
+        {
+            "id": "311005032",
+            "name": "NETWORK BLUE NEW ENGLAND OPTIONS V.5",
+            "planIndicator": false
+        },
+        {
+            "id": "311005016",
+            "name": "NETWORK BLUE NEW ENGLAND WITH HOSPITAL CHOICE COST SHARE FEATURE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005031",
+            "name": "NETWORK BLUE OPTIONS V.5",
+            "planIndicator": false
+        },
+        {
+            "id": "311005034",
+            "name": "NETWORK BLUE SELECT",
+            "planIndicator": false
+        },
+        {
+            "id": "311005012",
+            "name": "NETWORK BLUE WITH HOSPITAL CHOICE COST SHARE FEATURE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005030",
+            "name": "PPO BLUE OPTIONS V.5",
+            "planIndicator": false
+        },
+        {
+            "id": "311005002",
+            "name": "PPO OR EPO",
+            "planIndicator": false
+        },
+        {
+            "id": "311005003",
+            "name": "PPO OR EPO WITH HOSPITAL CHOICE COST SHARE FEATURE",
+            "planIndicator": false
+        },
+        {
+            "id": "311005033",
+            "name": "PREFERRED BLUE PPO OPTIONS V.5",
+            "planIndicator": false
+        }
+    ],
+    "mleEligibility": "Y",
+    "customAccount": false
+}

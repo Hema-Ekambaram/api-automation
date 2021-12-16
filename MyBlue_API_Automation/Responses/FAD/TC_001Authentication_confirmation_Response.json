@@ -1,0 +1,28 @@
+{
+    "scopename": "AUTHENTICATED-AND-VERIFIED",
+    "access_token": "OmKzMm5jBZ0AEprgGNYVYmm3FgI7",
+    "refresh_token": "RVEAsvsoawZJOsaAn3ZSIdAmrzGPEQZU",
+    "issued": "2021-Dec-14T14:16:44.831+00:00",
+    "access_token_expires": "2021-Dec-14T14:31:43.831+00:00",
+    "refresh_token_expires": "2021-Dec-14T14:46:43.831+00:00",
+    "planTypes": {
+        "vision": "false",
+        "medical": "true",
+        "dental": "false"
+    },
+    "HasActivePlan": "true",
+    "userType": "MEMBER",
+    "migrationtype": "NONE",
+    "destinationURL": null,
+    "unreadMsgCount": 0,
+    "isALG": "false",
+    "isHEQ": "false",
+    "firstName": "VICTOR",
+    "hasDependents": "false",
+    "syntheticID": "AE3497B3E9E85F0EAC0A8A69D1554E5F087E14A3",
+    "memberPlans": "Dww3IGqcvMginxS2E8xkUeM5jOPviczaU96Whi/xX9AWQEqgi2IKuRdKwV1hjmeOys9vnyxdaSLbweeSWVWQ/SEdUqjjFhLhh9pqDIPVX3snsxt1o/tppJZz4hfiKzA9BE8F/K+FDBDoQiFA3OPBJIUSwRB9XVIxFQiI+XqnNGdVqgJkt2dBHlPQCETmXYDiOWjKF2HnF7+lrE2qLtRmA3KaNjufudDeNAefXLtUEBMkgNqYlmXlZU0jRWMQuL4MR4qNT/eqB/kD3n79cr5VYJS4DCX66fXyBFXdHSrWl2my8l93KPDiiQhLZ9+6wO1tfMF7MGnVk0j8x6bd3Mwxuw==",
+    "planInfo": {
+        "groupUacc": "0160",
+        "covEffDate": ""
+    }
+}

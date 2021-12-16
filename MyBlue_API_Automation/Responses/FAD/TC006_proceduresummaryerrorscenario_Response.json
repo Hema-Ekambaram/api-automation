@@ -1,0 +1,7 @@
+{
+    "error": {
+        "service": "findadoctorservice",
+        "code": "400",
+        "message": "Required String parameter 'vendorMemberNumber' is not present"
+    }
+}

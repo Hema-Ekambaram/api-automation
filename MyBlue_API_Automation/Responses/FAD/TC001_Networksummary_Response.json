@@ -1,0 +1,12 @@
+{
+    "error": {
+        "service": "findadoctorservice",
+        "code": "2005",
+        "message": "The system is temporarily unavailable",
+        "externalError": {
+            "service": "Coverage service",
+            "code": "00004",
+            "message": "DataService Internal Error"
+        }
+    }
+}

@@ -28,5 +28,24 @@ public class ReadConfig {
 		
 		return value;
 	}
+	
+	public static String readParamkey(String Key) throws IOException
+	{
+		
+		String Keyvalue = null;
+		try
+		{
+			fis = new FileInputStream(new File("Configuration/Config.properties"));
+			pro = new Properties();
+			pro.load(fis);
+			Keyvalue = pro.get(Key).toString();
+		}
+		catch (Exception e)
+		{
+			System.out.println(e.getMessage());
+		}
+		
+		return Keyvalue;
+	}
 
 }

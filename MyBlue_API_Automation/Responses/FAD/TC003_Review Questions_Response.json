@@ -1,0 +1,52 @@
+{
+    "questions": [
+        {
+            "id": "1",
+            "type": "A",
+            "text": "How would you rate your overall experience and satisfaction with this healthcare provider?",
+            "required": "true"
+        },
+        {
+            "id": "2",
+            "type": "B",
+            "text": "Would you recommend this medical practitioner to your friends/family?",
+            "required": "true"
+        },
+        {
+            "id": "3",
+            "type": "A",
+            "text": "How well did the healthcare provider communicate with you about your health concerns?",
+            "required": "false"
+        },
+        {
+            "id": "4",
+            "type": "A",
+            "text": "How would you rate the provider's availability for your appointment?",
+            "required": "false"
+        },
+        {
+            "id": "5",
+            "type": "A",
+            "text": "How would you rate the provider's overall practice environment?",
+            "required": "false"
+        },
+        {
+            "id": "6",
+            "type": "T",
+            "text": "Have additional comments to make about this healthcare provider?",
+            "required": "false"
+        },
+        {
+            "id": "7",
+            "type": "S",
+            "text": "Title for your review: ",
+            "required": "false"
+        },
+        {
+            "id": "8",
+            "type": "S",
+            "text": "Optional Screen Name: ",
+            "required": "false"
+        }
+    ]
+}

@@ -91,7 +91,7 @@ public class Utils {
 		
 	}
 	
-public void writeRespToJsonFile(Response resp, String filename, String sname)
+public static void writeRespToJsonFile(Response resp, String filename, String sname)
 	{
 		String responseBody =  resp.getBody().prettyPrint();
 		try {
@@ -279,9 +279,7 @@ public static Properties getreadProperty(String propertyFileocation) {
 	
 	  Random rnd = new Random();
 	  int uid = 1000+ rnd.nextInt(10000-1000);
-	  System.out.println(uid );
-	  String guid =String.valueOf(uid);
-	  System.out.println(guid );	
+	  String guid =String.valueOf(uid);	 	
 			return guid + guid + '-' + guid + '-' + guid + '-' + guid + '-' + guid + guid + guid;
 		
   }
